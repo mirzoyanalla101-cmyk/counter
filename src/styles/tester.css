@@ -1,0 +1,99 @@
+/* The tester. No transitions on anything a slider changes: direct manipulation
+   only (MOTION.md 6.4). Inversion is a tester tool, scoped to the stage. */
+
+.tester { display: grid; gap: var(--s-4); min-width: 0; }
+.tester > * { min-width: 0; }
+.faces { min-width: 0; }
+.sample::selection { background: var(--select); color: var(--ink); }
+.tester[data-invert="true"] .sample::selection { background: var(--inv-select); color: var(--inv-ink); }
+.tester-bar { display: flex; justify-content: space-between; gap: var(--s-3); flex-wrap: wrap; align-items: center; }
+.faces { display: flex; gap: var(--s-1); flex-wrap: wrap; }
+.faces button[aria-checked="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+.tester-body { display: grid; gap: var(--s-5); grid-template-columns: minmax(0, 1fr); align-items: start; }
+@media (min-width: 960px) { .tester-body { grid-template-columns: minmax(0, 1fr) 20rem; } }
+
+.stage {
+  --size: 72px; --lh: 1.1; --track: 0;
+  background: var(--paper); color: var(--ink);
+  border: 1px solid var(--hairline); border-radius: var(--radius);
+  padding: var(--s-5) var(--s-4) var(--s-6);
+  min-height: 50vh; position: relative;
+  display: grid; gap: var(--s-6);
+}
+.stage.compare { grid-template-columns: 1fr; }
+@media (min-width: 700px) { .stage.compare { grid-template-columns: 1fr 1fr; } }
+.tester[data-invert="true"] .stage { background: var(--inv-paper); color: var(--inv-ink); border-color: var(--inv-paper); }
+.tester[data-invert="true"] .pane-head, .tester[data-invert="true"] .pane-name { color: var(--inv-ink-2); }
+.tester[data-invert="true"] .lite-note { color: var(--inv-ink-2); }
+.tester[data-invert="true"] .sample:focus-visible { outline-color: var(--inv-accent); }
+
+.pane { min-width: 0; }
+.pane-head { display: flex; gap: var(--s-3); align-items: baseline; font-size: var(--t-xs); color: var(--ink-2); margin-bottom: var(--s-3); min-height: 1.5em; }
+.pane-name { color: inherit; font-weight: 600; }
+.sample {
+  font-size: var(--size);
+  line-height: var(--lh);
+  letter-spacing: calc(var(--track) * 0.001em);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  outline: none;
+  caret-color: var(--accent);
+  min-height: 1em;
+  font-synthesis: none;
+}
+.sample:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; }
+/* Loading: the metric-matched fallback holds the space exactly; it is shown
+   dimmed and labelled rather than hidden behind a grey box. */
+.pane[data-font="loading"] .sample { opacity: 0.35; }
+.pane[data-font="ready"] .sample { opacity: 1; transition: opacity var(--mid) var(--ease-out); }
+
+.stage[data-lite="true"] { max-height: 100vh; overflow: hidden; }
+.lite-note { position: absolute; left: var(--s-4); bottom: var(--s-2); font-size: var(--t-xs); color: var(--ink-2); margin: 0; }
+
+/* Controls */
+.controls { background: var(--paper-2); border-radius: var(--radius); padding: var(--s-4); display: grid; gap: var(--s-4); }
+.controls .ess, .controls .more { display: grid; gap: var(--s-4); }
+.more-btn { display: none; }
+.ctl { border: 0; margin: 0; padding: 0; min-width: 0; }
+.ctl legend { font-size: var(--t-xs); color: var(--ink-2); padding: 0; margin-bottom: var(--s-2); }
+.ctl-head { display: flex; justify-content: space-between; align-items: end; gap: var(--s-2); }
+.ctl-head label { margin: 0; }
+.ctl-foot { display: flex; justify-content: space-between; align-items: center; font-size: var(--t-xs); }
+.tag { font-size: 0.85em; color: var(--ink-2); font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }
+.num-wrap { display: inline-flex; align-items: center; gap: var(--s-1); }
+.num { width: 5.5rem !important; min-height: 2.25rem !important; padding: var(--s-1) var(--s-2) !important; text-align: right; font-variant-numeric: tabular-nums; }
+.unit { font-size: var(--t-xs); color: var(--ink-2); }
+.track { position: relative; }
+.def-mark { position: absolute; left: calc(var(--def) * 0.96 + 2%); top: 4px; width: 2px; height: 8px; background: var(--ink-2); pointer-events: none; }
+.link-btn { min-height: var(--tap); padding: 0; border: 0; background: none; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 0.18em; font-size: var(--t-xs); }
+.check { display: flex; align-items: center; gap: var(--s-2); min-height: var(--tap); margin-top: var(--s-2); color: var(--ink); font-size: var(--t-s); }
+.check input { width: 1.1rem; height: 1.1rem; accent-color: var(--accent); }
+.seg { display: flex; flex-wrap: wrap; gap: var(--s-1); }
+.seg button { flex: 1 1 auto; padding: 0 var(--s-3); }
+
+.feats .feat { display: grid; gap: var(--s-2); padding: var(--s-3) 0; border-top: 1px solid var(--hairline); }
+.feats .feat button { justify-self: start; }
+
+/* Feature demonstrations: shared by the tester and the features page */
+.fdemo { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-4); }
+.fdemo-col { display: grid; gap: var(--s-1); align-content: start; }
+.fdemo-label { font-size: var(--t-xs); color: var(--ink-2); font-family: var(--face-ui); }
+.fs { font-size: 1.75rem; line-height: 1.25; }
+.fdemo.compact .fs { font-size: 1.15rem; }
+.fs-table { white-space: pre; text-align: right; display: block; }
+
+/* Phone: the stage first, then the two controls that matter (size and the
+   face's main axis), the rest on request. Nothing floats over the text. */
+@media (max-width: 959px) {
+  .faces { flex: 1 1 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 calc(-1 * var(--gutter)); padding: 0 var(--gutter); }
+  .faces button { flex: none; }
+  .more-btn { display: block; width: 100%; }
+  .controls[data-open="false"] .more { display: none; }
+  .controls .ess .ctl-foot .muted { display: none; }
+  .stage { min-height: 38vh; padding: var(--s-4) var(--s-3) var(--s-5); }
+  .tester-head p { display: none; }
+  .tester-head { padding: var(--s-4) 0 var(--s-2); }
+  .tester-head h1 { font-size: var(--t-xl); }
+}
+button[aria-pressed="true"] .tag, .faces button[aria-checked="true"] .tag { color: inherit; }

@@ -1,0 +1,37 @@
+{
+  "ui": {
+    "source_ttf": 488584,
+    "subset_woff2": 24744,
+    "characters": 126
+  },
+  "tramo": {
+    "source_ttf": 328636,
+    "text": 49948,
+    "text_italic": 49256,
+    "full": 108996
+  },
+  "cruce": {
+    "source_ttf": 532636,
+    "text": 99088,
+    "text_italic": 112332,
+    "full": 266416
+  },
+  "pauta": {
+    "source_ttf": 240164,
+    "text": 76616,
+    "text_italic": 94264,
+    "full": 87036
+  },
+  "glosa": {
+    "source_ttf": 168556,
+    "text": 39252,
+    "text_italic": 44416,
+    "full": 69332
+  },
+  "rotulo": {
+    "source_ttf": 744936,
+    "text": 62436,
+    "text_italic": 67040,
+    "full": 203020
+  }
+}

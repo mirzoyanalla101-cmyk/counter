@@ -1,0 +1,44 @@
+{
+  "tramo": {
+    "local": "Times New Roman",
+    "sizeAdjust": 115.49,
+    "ascent": 80.96,
+    "descent": 22.95,
+    "lineGap": 0.0
+  },
+  "cruce": {
+    "local": "Arial",
+    "sizeAdjust": 105.79,
+    "ascent": 101.04,
+    "descent": 27.69,
+    "lineGap": 0.0
+  },
+  "pauta": {
+    "local": "Arial",
+    "sizeAdjust": 105.62,
+    "ascent": 93.92,
+    "descent": 29.35,
+    "lineGap": 0.0
+  },
+  "glosa": {
+    "local": "Times New Roman",
+    "sizeAdjust": 109.8,
+    "ascent": 84.5,
+    "descent": 31.13,
+    "lineGap": 0.0
+  },
+  "rotulo": {
+    "local": "Arial",
+    "sizeAdjust": 114.11,
+    "ascent": 84.83,
+    "descent": 22.0,
+    "lineGap": 0.0
+  },
+  "ui": {
+    "local": "Arial",
+    "sizeAdjust": 100.33,
+    "ascent": 92.47,
+    "descent": 24.33,
+    "lineGap": 0.0
+  }
+}

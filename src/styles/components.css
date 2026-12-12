@@ -1,0 +1,72 @@
+/* Shared interface components: lists, forms, the calculator, tables. */
+
+.plain-list { list-style: none; padding: 0; margin: 0; }
+.plain-list li { padding: var(--s-2) 0; border-bottom: 1px solid var(--hairline); }
+
+/* Home */
+.home-top { padding: var(--s-7) var(--gutter) var(--s-5); }
+.home-top h1 { max-width: 16ch; }
+.lede { font-size: var(--t-m); max-width: var(--w-read); margin-top: var(--s-4); color: var(--ink-2); }
+.home-try { padding-bottom: var(--s-7); }
+.home-line { margin: var(--s-3) 0 var(--s-4); }
+.home-line .sample { font-size: clamp(2.5rem, 9vw, 6rem); line-height: 1.05; border-bottom: 1px solid var(--hairline); padding-bottom: var(--s-3); }
+.home-line[data-font="loading"] .sample { opacity: 0.35; }
+
+/* Family rows */
+.fam-rows { list-style: none; margin: 0; padding: 0; }
+.fam-rows li { border-top: 1px solid var(--hairline); }
+.fam-rows li:last-child { border-bottom: 1px solid var(--hairline); }
+.fam-row { display: grid; gap: var(--s-3); padding: var(--s-5) 0; text-decoration: none; color: var(--ink); align-items: center; }
+@media (min-width: 760px) { .fam-row { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); } }
+.fam-row:hover { color: var(--ink); }
+.fam-row:hover .fam-for { text-decoration: underline; text-decoration-color: var(--accent); }
+.namepath { display: block; width: auto; max-width: 100%; overflow: visible; }
+.fam-meta { display: grid; gap: var(--s-1); }
+.fam-for { font-weight: 600; font-size: var(--t-m); }
+.fam-line { color: var(--ink-2); }
+
+/* Journal */
+.journal-list { list-style: none; padding: 0; margin: 0; max-width: 46rem; }
+.journal-item { display: grid; gap: var(--s-1); padding: var(--s-5) 0; border-top: 1px solid var(--hairline); text-decoration: none; color: var(--ink); }
+.j-title { font-size: var(--t-l); font-weight: 600; }
+.journal-item:hover .j-title { text-decoration: underline; text-decoration-color: var(--accent); }
+.j-dek { color: var(--ink-2); font-size: var(--t-m); max-width: var(--w-read); }
+.j-h1 { font-size: clamp(2rem, 6vw, 3rem); }
+
+/* Forms */
+.enquiry { background: var(--paper-2); padding: var(--s-5); border-radius: var(--radius); max-width: 34rem; }
+.enquiry input, .enquiry textarea { background: var(--paper); }
+fieldset { border: 0; padding: 0; margin: 0; }
+legend { font-size: var(--t-xs); color: var(--ink-2); margin-bottom: var(--s-2); padding: 0; }
+
+/* Calculator */
+.calc { display: grid; gap: var(--s-5); }
+@media (min-width: 900px) { .calc { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: start; } .calc > .enquiry, .calc > p { grid-column: 1 / -1; } }
+.calc-form { display: grid; gap: var(--s-4); }
+.calc-out { display: grid; gap: var(--s-2); border: 2px solid var(--accent); border-radius: var(--radius); padding: var(--s-5); align-content: start; }
+.calc-figure { font-size: var(--t-xxl); font-weight: 600; line-height: 1; }
+.calc-what { font-weight: 600; }
+.calc-summary { font-size: var(--t-m); line-height: 1.5; }
+
+.table-scroll { overflow-x: auto; }
+.price-table { border-collapse: collapse; width: 100%; min-width: 40rem; font-size: var(--t-s); }
+.price-table th, .price-table td { text-align: left; padding: var(--s-3) var(--s-3) var(--s-3) 0; border-bottom: 1px solid var(--hairline); }
+.price-table td { text-align: right; }
+.price-table thead th { font-size: var(--t-xs); color: var(--ink-2); font-weight: 600; }
+
+/* About, tester text alternative */
+.people, .alt-list { display: grid; gap: var(--s-5); margin: 0; }
+@media (min-width: 800px) { .people { grid-template-columns: repeat(3, 1fr); } }
+.people dt, .alt-list dt { font-weight: 600; margin-bottom: var(--s-1); }
+.people dd, .alt-list dd { margin: 0; color: var(--ink-2); max-width: var(--w-read); }
+
+/* Search */
+.glyph-hits { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-3); }
+.glyph-hits a { display: grid; justify-items: center; gap: var(--s-1); padding: var(--s-3) var(--s-4); border: 1px solid var(--rule); border-radius: var(--radius); text-decoration: none; min-width: 7rem; }
+.gh-char { font-size: 4rem; line-height: 1.1; }
+
+.btn-link { display: inline-flex; align-items: center; min-height: var(--tap); padding: 0 var(--s-4); background: var(--ink); color: var(--paper); text-decoration: none; border-radius: var(--radius); }
+.btn-link:hover { background: var(--accent); color: var(--on-accent); }
+.tester-head { padding-bottom: var(--s-4); }
+.nl-row input { min-width: 0; }
+.price-table thead th + th { text-align: right; }

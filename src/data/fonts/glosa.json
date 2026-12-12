@@ -1,0 +1,180 @@
+{
+ "slug": "glosa",
+ "fileFamily": "Gelasio",
+ "designerInFile": "Eben Sorkin",
+ "licenceInFile": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+ "copyrightInFile": "Copyright 2022 The Gelasio Project Authors (https://github.com/SorkinType/Gelasio)",
+ "metrics": {
+  "unitsPerEm": 2048,
+  "ascender": 1900,
+  "descender": -700,
+  "lineGap": 0,
+  "xHeight": 986,
+  "capHeight": 1419
+ },
+ "axes": [
+  {
+   "tag": "wght",
+   "name": "Weight",
+   "min": 400,
+   "default": 400,
+   "max": 700,
+   "registered": true
+  }
+ ],
+ "instances": [
+  {
+   "name": "Regular",
+   "coords": {
+    "wght": 400
+   }
+  },
+  {
+   "name": "Medium",
+   "coords": {
+    "wght": 500
+   }
+  },
+  {
+   "name": "SemiBold",
+   "coords": {
+    "wght": 600
+   }
+  },
+  {
+   "name": "Bold",
+   "coords": {
+    "wght": 700
+   }
+  }
+ ],
+ "features": {
+  "case": [
+   40,
+   41,
+   45,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   64,
+   91,
+   92,
+   93,
+   123,
+   125,
+   171,
+   183,
+   187,
+   8210,
+   8211,
+   8212,
+   8226,
+   8249,
+   8250
+  ],
+  "frac": [
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57
+  ],
+  "liga": [
+   102
+  ],
+  "lnum": [
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57
+  ],
+  "onum": [
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57
+  ],
+  "ordn": [
+   78
+  ],
+  "pnum": [],
+  "sinf": [
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57
+  ],
+  "subs": [
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57
+  ],
+  "sups": [
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57
+  ],
+  "tnum": [
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57
+  ],
+  "zero": [
+   48
+  ]
+ },
+ "textGlyphCount": 375
+}

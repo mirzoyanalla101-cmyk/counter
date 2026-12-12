@@ -1,0 +1,170 @@
+[
+  {
+    "slug": "tramo",
+    "name": "Tramo",
+    "for": "Editorial text on screens",
+    "line": "A slab serif for long reading on ordinary screens, drawn so its serifs survive at 13px on a cheap display.",
+    "designer": "Inés Calatayud",
+    "problem": "Editorial sites set body copy at 15–17px on phones whose rendering eats thin joins. Tramo keeps its serifs blunt and its counters open so the text does not grey out.",
+    "bigWord": "Reglamento",
+    "bigWordWhy": "R, g and the double-storey a show the slab terminals, the open bowl of g and the stress all at once; 'mento' tests the even rhythm of n and m that long text depends on.",
+    "sample": "The council published its revised timetable on Thursday, two weeks later than promised. Most of the changes are small: a bus that leaves four minutes earlier, a tram that no longer stops at the market after nine.",
+    "pairWith": "pauta",
+    "animateAxis": "wght",
+    "pages": [
+      "specimen",
+      "characters",
+      "features",
+      "in-use",
+      "licensing"
+    ],
+    "basePrice": 180,
+    "source": {
+      "font": "Bitter",
+      "designer": "Sol Matas (Huerta Tipográfica) and the Bitter Project Authors",
+      "licence": "SIL Open Font License 1.1",
+      "url": "https://github.com/solmatas/BitterPro",
+      "dir": "bitter",
+      "roman": "Bitter[wght].ttf",
+      "italic": "Bitter-Italic[wght].ttf",
+      "fallback": "serif"
+    },
+    "display": {
+      "wght": 600
+    }
+  },
+  {
+    "slug": "cruce",
+    "name": "Cruce",
+    "for": "Signage and wayfinding",
+    "line": "A humanist sans with a width axis, so a long place name fits a fixed panel without being squashed by software.",
+    "designer": "Inés Calatayud",
+    "problem": "Sign panels have a fixed width and names do not. Signmakers compress type horizontally, which thins the verticals. Cruce's width axis narrows the letters and keeps the stems.",
+    "bigWord": "Ayuntamiento",
+    "bigWordWhy": "Twelve letters is a typical long destination name. A, y and the two t's show the width axis most clearly; the word is long enough that narrowing it is the point.",
+    "sample": "Platform 4 for Xàtiva and Alcoi. Lifts are at the north end of the concourse; the south exit closes at 22:00. Tickets bought on board cost 0.50 more.",
+    "pairWith": "tramo",
+    "animateAxis": "wdth",
+    "pages": [
+      "specimen",
+      "characters",
+      "features",
+      "in-use",
+      "licensing"
+    ],
+    "basePrice": 220,
+    "source": {
+      "font": "Open Sans",
+      "designer": "Steve Matteson; variable version by the Monotype Design Team",
+      "licence": "SIL Open Font License 1.1",
+      "url": "https://github.com/googlefonts/opensans",
+      "dir": "opensans",
+      "roman": "OpenSans[wdth,wght].ttf",
+      "italic": "OpenSans-Italic[wdth,wght].ttf",
+      "fallback": "sans"
+    },
+    "display": {
+      "wght": 600,
+      "wdth": 82
+    }
+  },
+  {
+    "slug": "pauta",
+    "name": "Pauta",
+    "for": "Interfaces",
+    "line": "A geometric sans with an optical-size axis: looser and sturdier at 9pt for labels, tighter and finer at 40pt for headings.",
+    "designer": "Marc Vidal",
+    "problem": "Interface type lives between a 9px badge and a 40px title. One drawing cannot serve both, so Pauta carries both drawings and interpolates between them.",
+    "bigWord": "Ajustes",
+    "bigWordWhy": "It is the word on the settings screen of a Spanish phone. The j and the s show the contrast change across optical sizes; the A and t show the spacing change.",
+    "sample": "Your changes were saved at 14:32. Two devices are still signed in: an iPad last seen yesterday and a laptop last seen 3 hours ago. Sign out of devices you no longer use.",
+    "pairWith": "glosa",
+    "animateAxis": "opsz",
+    "pages": [
+      "specimen",
+      "characters",
+      "features",
+      "in-use",
+      "licensing"
+    ],
+    "basePrice": 200,
+    "source": {
+      "font": "DM Sans",
+      "designer": "Colophon Foundry, based on Poppins by Jonny Pinhorn (Indian Type Foundry)",
+      "licence": "SIL Open Font License 1.1",
+      "url": "https://github.com/googlefonts/dm-fonts",
+      "dir": "dmsans",
+      "roman": "DMSans[opsz,wght].ttf",
+      "italic": "DMSans-Italic[opsz,wght].ttf",
+      "fallback": "sans"
+    },
+    "display": {
+      "wght": 500,
+      "opsz": 40
+    }
+  },
+  {
+    "slug": "glosa",
+    "name": "Glosa",
+    "for": "Book text",
+    "line": "A sturdy text serif with a deliberately short weight range, from Regular to Bold and nothing either side.",
+    "designer": "Noor Haddad",
+    "problem": "A book face needs a regular, a bold for emphasis and very little else. Glosa stops at 400 and 700 on purpose; the narrow range keeps the colour of a page even.",
+    "bigWord": "Quijote",
+    "bigWordWhy": "Q's tail, the j descending under the baseline and the ball terminals of the lowercase are the three places a book face shows its character.",
+    "sample": "He had read so many books of chivalry that he decided to become a knight himself. The chapters that follow are the record of three journeys, 126 pages of footnotes, and one windmill.",
+    "pairWith": "cruce",
+    "animateAxis": "wght",
+    "pages": [
+      "specimen",
+      "characters",
+      "licensing"
+    ],
+    "basePrice": 120,
+    "source": {
+      "font": "Gelasio",
+      "designer": "Eben Sorkin (Sorkin Type)",
+      "licence": "SIL Open Font License 1.1",
+      "url": "https://github.com/SorkinType/Gelasio",
+      "dir": "gelasio",
+      "roman": "Gelasio[wght].ttf",
+      "italic": "Gelasio-Italic[wght].ttf",
+      "fallback": "serif"
+    },
+    "display": {
+      "wght": 500
+    }
+  },
+  {
+    "slug": "rotulo",
+    "name": "Rótulo",
+    "for": "Display: posters and shopfronts",
+    "line": "A wide geometric sans after the painted shop signs of Valencia's old centre, from hairline to black.",
+    "designer": "Noor Haddad",
+    "problem": "Painted shop signs use wide, round capitals that read across a street. Rótulo is drawn for that distance and that size, and is not meant for text.",
+    "bigWord": "Horchata",
+    "bigWordWhy": "A word you still see painted on Valencian shopfronts. The round C and O carry the geometry; H, R and A show how wide the capitals are.",
+    "sample": "OPEN TUESDAY TO SUNDAY. FRESH EVERY MORNING SINCE 1932. ASK INSIDE ABOUT ORDERS FOR WEDDINGS AND FIESTAS.",
+    "pairWith": "tramo",
+    "animateAxis": "wght",
+    "pages": [
+      "specimen",
+      "characters",
+      "licensing"
+    ],
+    "basePrice": 90,
+    "source": {
+      "font": "Montserrat",
+      "designer": "Julieta Ulanovsky, with Sol Matas, Juan Pablo del Peral and Jacques Le Bailly",
+      "licence": "SIL Open Font License 1.1",
+      "url": "https://github.com/JulietaUla/Montserrat",
+      "dir": "montserrat",
+      "roman": "Montserrat[wght].ttf",
+      "italic": "Montserrat-Italic[wght].ttf",
+      "fallback": "sans"
+    },
+    "display": {
+      "wght": 700
+    }
+  }
+]

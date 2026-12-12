@@ -1,0 +1,114 @@
+/* Specimen template: shared by every family. A new family needs no new CSS. */
+
+.spec-top { padding-top: var(--s-5); padding-bottom: var(--s-6); }
+.spec-id { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s-2) var(--s-4); }
+.spec-id h1 { font-size: var(--t-xl); }
+.spec-for { font-size: var(--t-m); color: var(--ink-2); }
+.spec-line { max-width: var(--w-read); margin-top: var(--s-2); font-size: var(--t-m); }
+
+/* The big word. Sized from its widest state along the animated axis (measured
+   at build), so the sweep never overflows and never moves anything else. */
+.bigword-wrap, .bigword-pair { margin: var(--s-5) 0 var(--s-4); }
+.bigword {
+  font-size: min(calc((100vw - 2 * var(--gutter)) / var(--widest) * 0.97), calc(var(--w-wide) / var(--widest) * 0.97), 15rem);
+  line-height: 1.05;
+  white-space: nowrap;
+  font-kerning: normal;
+  font-synthesis: none;
+  margin: 0;
+}
+.bigword-wrap[data-font="loading"] .bigword { opacity: 0.35; }
+.bigword-cap .tnum { min-width: 9.5em; }
+.status-line { min-height: 1.5em; margin-top: var(--s-2) !important; }
+.bigword-cap { display: flex; flex-wrap: nowrap; white-space: nowrap; gap: var(--s-2) var(--s-4); align-items: center; font-size: var(--t-xs); color: var(--ink-2); min-height: var(--tap); }
+.bigword-pair { display: grid; gap: var(--s-3); }
+.bigword-pair figure { margin: 0; }
+.bigword-pair figcaption { font-size: var(--t-xs); color: var(--ink-2); }
+@media (min-width: 800px) { .bigword-pair { grid-template-columns: 1fr 1fr; } .bigword-pair .bigword { font-size: min(calc((50vw - 2 * var(--gutter)) / (var(--widest) / 2.1) * 0.9), 8rem); } }
+
+/* Waterfall: one line per size, clipped rather than wrapped */
+.waterfall { display: grid; gap: var(--s-2); }
+.wf-row { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); gap: var(--s-3); align-items: baseline; }
+.wf-row p { white-space: nowrap; overflow: hidden; line-height: 1.2; }
+.wf-size { font-size: var(--t-xs); color: var(--ink-2); text-align: right; }
+
+/* Reading sizes: stacked on a phone, side by side when there is room */
+.paras { display: grid; gap: var(--s-6); }
+@media (min-width: 900px) { .paras { grid-template-columns: 0.8fr 0.9fr 1.2fr; } }
+.paras figure { margin: 0; }
+.paras figcaption { font-size: var(--t-xs); color: var(--ink-2); margin-bottom: var(--s-2); }
+.paras p { max-width: 68ch; }
+
+.charstrip p { font-size: clamp(1.5rem, 5vw, 2.75rem); line-height: 1.25; overflow-wrap: anywhere; letter-spacing: 0.02em; }
+.charstrip p.small { font-size: var(--t-xs); letter-spacing: 0; margin-top: var(--s-3); }
+
+.pairing { display: grid; gap: var(--s-3); max-width: 44rem; }
+.pair-sample { background: var(--paper-2); padding: var(--s-5); border-radius: var(--radius); display: grid; gap: var(--s-3); }
+.pair-sample h3 { font-size: clamp(1.75rem, 6vw, 2.75rem); line-height: 1.08; font-weight: 600; letter-spacing: -0.01em; }
+.pair-sample p { font-size: 1rem; line-height: 1.55; }
+.pair-eyebrow { font-size: 0.8125rem !important; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-2); }
+
+.price-block { display: grid; gap: var(--s-3); max-width: var(--w-read); }
+.price-from { font-size: var(--t-xl); font-weight: 600; }
+.price-list { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s-2); font-variant-numeric: tabular-nums; }
+
+/* The tester on a specimen */
+.mini { display: grid; gap: var(--s-4); }
+@media (min-width: 900px) { .mini { grid-template-columns: minmax(0, 1fr) 18rem; align-items: start; } }
+.mini-stage { --size: 56px; border: 1px solid var(--hairline); border-radius: var(--radius); padding: var(--s-5) var(--s-4); min-height: 10rem; }
+.mini-controls { background: var(--paper-2); padding: var(--s-4); border-radius: var(--radius); display: grid; gap: var(--s-4); }
+
+/* Characters */
+.glyph-search { max-width: var(--w-read); margin-bottom: var(--s-5); }
+.glyph-group { content-visibility: auto; contain-intrinsic-size: auto 30rem; padding: var(--s-4) 0; }
+.glyph-group h2 { font-family: var(--face-ui); font-size: var(--t-s); margin-bottom: var(--s-3); }
+.glyph-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(3.5rem, 1fr)); gap: 1px; background: var(--hairline); border: 1px solid var(--hairline); }
+.glyph { min-height: 3.5rem; aspect-ratio: 1; border: 0; border-radius: 0; background: var(--paper); font-size: 1.75rem; padding: 0; font-family: inherit; line-height: 1; transition: none; }
+.glyph:hover { background: var(--paper-2); }
+.glyph:focus-visible { outline-offset: -2px; position: relative; z-index: 1; }
+.glyph-groups[data-font="loading"] .glyph { color: var(--ink-2); }
+.glyph-groups:empty { min-height: 150vh; }  /* holds the space until the list arrives: no shift */
+
+.glyph-dialog { border: 0; border-radius: var(--radius); padding: var(--s-5); width: min(40rem, 94vw); background: var(--paper); color: var(--ink); }
+.glyph-dialog::backdrop { background: var(--scrim); }
+.gd-head { display: flex; justify-content: space-between; align-items: start; gap: var(--s-3); }
+.gd-head h2 { font-size: var(--t-m); text-transform: capitalize; }
+.gd-canvas { width: 100%; height: min(60vh, 22rem); display: block; margin: var(--s-4) 0; }
+.gd-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: var(--s-2) var(--s-4); margin: 0 0 var(--s-4); font-size: var(--t-xs); }
+.gd-metrics dt { color: var(--ink-2); }
+.gd-metrics dd { margin: 0; font-size: var(--t-s); }
+@media (prefers-reduced-motion: no-preference) {
+  .glyph-dialog[open] { animation: gd-in var(--mid) var(--ease-out); }
+}
+@keyframes gd-in { from { opacity: 0; transform: scale(0.96); } to { opacity: 1; transform: none; } }
+
+/* Features page: before/after cross-fade */
+.feature-row { padding: var(--s-6) 0; border-top: 1px solid var(--hairline); display: grid; gap: var(--s-4); }
+.feature-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--s-3); }
+.xfade { display: grid; }
+.xf-layer { grid-area: 1 / 1; opacity: 0; transition: opacity var(--mid) var(--ease-out); }
+.xf-layer[data-on="true"] { opacity: 1; }
+.xfade .fs { font-size: clamp(2rem, 8vw, 4.5rem); line-height: 1.15; }
+.xfade .fs-table { text-align: left; }
+
+/* In use */
+.inuse { display: grid; gap: var(--s-6); }
+@media (min-width: 900px) { .inuse { grid-template-columns: 1fr 1fr; } }
+.iu { margin: 0; }
+.iu figcaption { font-size: var(--t-xs); color: var(--ink-2); margin-top: var(--s-2); }
+.iu-frame { border-radius: var(--radius); padding: var(--s-6) var(--s-5); min-height: 20rem; font-family: var(--face); }
+.iu-book .iu-frame { background: var(--paper); border: 1px solid var(--hairline); font-size: 14px; line-height: 1.43; display: grid; gap: 0.75em; align-content: start; }
+.iu-book .iu-text { max-width: 62ch; text-indent: 1.2em; hyphens: auto; }
+.iu-run { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
+.iu-folio { font-size: 11px; color: var(--ink-2); text-align: center; margin-top: auto; }
+.iu-sign .iu-frame { background: var(--inv-paper); color: var(--inv-ink); display: grid; align-content: center; gap: var(--s-2); }
+.iu-arrow { font-size: 4rem; line-height: 1; font-family: var(--face-ui); }
+.iu-dest { font-size: clamp(2rem, 6vw, 3.25rem); font-weight: 600; line-height: 1.05; }
+.iu-sub { font-size: 1.25rem; color: var(--inv-ink-2); }
+.iu-ui .iu-frame { background: var(--paper-2); max-width: 24rem; padding: var(--s-5) 0; }
+.iu-title { font-size: 28px; font-weight: 650; padding: 0 var(--s-4) var(--s-3); }
+.iu-row { font-size: 17px; display: flex; justify-content: space-between; padding: var(--s-3) var(--s-4); border-top: 1px solid var(--hairline); background: var(--paper); }
+.iu-note { font-size: 13px; color: var(--ink-2); padding: var(--s-3) var(--s-4); }
+.iu-poster .iu-frame { background: var(--ink); color: var(--paper); display: grid; align-content: end; gap: var(--s-3); overflow: hidden; }
+.iu-big { font-size: clamp(3rem, 10vw, 6.5rem); line-height: 0.95; font-weight: 800; letter-spacing: -0.02em; overflow-wrap: anywhere; }
+.iu-meta { font-size: 1rem; }

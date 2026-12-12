@@ -1,0 +1,87 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/typefaces/albor",
+      "destination": "/typefaces/rotulo",
+      "permanent": true
+    },
+    {
+      "source": "/typefaces/albor/:page",
+      "destination": "/typefaces/rotulo/:page",
+      "permanent": true
+    },
+    {
+      "source": "/fonts",
+      "destination": "/typefaces",
+      "permanent": true
+    },
+    {
+      "source": "/type-tester",
+      "destination": "/tester",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/fonts/v1/(.*)\\.woff2",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/cards/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/data/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/jobs/flush",
+      "schedule": "0 7 * * *"
+    }
+  ]
+}

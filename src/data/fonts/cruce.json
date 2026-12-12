@@ -1,0 +1,257 @@
+{
+ "slug": "cruce",
+ "fileFamily": "Open Sans",
+ "designerInFile": "Monotype Design Team",
+ "licenceInFile": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+ "copyrightInFile": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
+ "metrics": {
+  "unitsPerEm": 2048,
+  "ascender": 2189,
+  "descender": -600,
+  "lineGap": 0,
+  "xHeight": 1096,
+  "capHeight": 1462
+ },
+ "axes": [
+  {
+   "tag": "wght",
+   "name": "Weight",
+   "min": 300,
+   "default": 400,
+   "max": 800,
+   "registered": true
+  },
+  {
+   "tag": "wdth",
+   "name": "Width",
+   "min": 75,
+   "default": 100,
+   "max": 100,
+   "registered": true
+  }
+ ],
+ "instances": [
+  {
+   "name": "Light",
+   "coords": {
+    "wght": 300,
+    "wdth": 100
+   }
+  },
+  {
+   "name": "Regular",
+   "coords": {
+    "wght": 400,
+    "wdth": 100
+   }
+  },
+  {
+   "name": "SemiBold",
+   "coords": {
+    "wght": 600,
+    "wdth": 100
+   }
+  },
+  {
+   "name": "Bold",
+   "coords": {
+    "wght": 700,
+    "wdth": 100
+   }
+  },
+  {
+   "name": "ExtraBold",
+   "coords": {
+    "wght": 800,
+    "wdth": 100
+   }
+  },
+  {
+   "name": "Condensed Light",
+   "coords": {
+    "wght": 300,
+    "wdth": 75
+   }
+  },
+  {
+   "name": "Condensed Regular",
+   "coords": {
+    "wght": 400,
+    "wdth": 75
+   }
+  },
+  {
+   "name": "Condensed SemiBold",
+   "coords": {
+    "wght": 600,
+    "wdth": 75
+   }
+  },
+  {
+   "name": "Condensed Bold",
+   "coords": {
+    "wght": 700,
+    "wdth": 75
+   }
+  },
+  {
+   "name": "Condensed ExtraBold",
+   "coords": {
+    "wght": 800,
+    "wdth": 75
+   }
+  }
+ ],
+ "features": {
+  "frac": [
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57
+  ],
+  "liga": [
+   102
+  ],
+  "lnum": [],
+  "onum": [
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57
+  ],
+  "ordn": [],
+  "pnum": [
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57
+  ],
+  "salt": [
+   73,
+   74,
+   103,
+   204,
+   205,
+   206,
+   207,
+   285,
+   287,
+   289,
+   291,
+   296,
+   298,
+   300,
+   302,
+   304,
+   306,
+   308
+  ],
+  "ss01": [
+   73,
+   74,
+   103,
+   204,
+   205,
+   206,
+   207,
+   285,
+   287,
+   289,
+   291,
+   296,
+   298,
+   300,
+   302,
+   304,
+   306,
+   308
+  ],
+  "ss02": [
+   103,
+   285,
+   287,
+   289,
+   291
+  ],
+  "ss03": [
+   73,
+   74,
+   204,
+   205,
+   206,
+   207,
+   296,
+   298,
+   300,
+   302,
+   304,
+   306,
+   308
+  ],
+  "subs": [
+   40,
+   41,
+   43,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   61,
+   104,
+   107,
+   108,
+   109,
+   110,
+   112,
+   115,
+   116
+  ],
+  "sups": [
+   40,
+   41,
+   43,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   61,
+   110
+  ],
+  "tnum": [],
+  "zero": [
+   48
+  ]
+ },
+ "textGlyphCount": 366
+}

@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-ssr
+scripts/fonts/out/*.ttf
+.env
+.env.*
+.vercel
+.DS_Store

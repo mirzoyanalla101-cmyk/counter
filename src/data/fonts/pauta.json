@@ -1,0 +1,181 @@
+{
+ "slug": "pauta",
+ "fileFamily": "DM Sans",
+ "designerInFile": "Colophon Foundry, Jonny Pinhorn",
+ "licenceInFile": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+ "copyrightInFile": "Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)",
+ "metrics": {
+  "unitsPerEm": 1000,
+  "ascender": 992,
+  "descender": -310,
+  "lineGap": 0,
+  "xHeight": 526,
+  "capHeight": 700
+ },
+ "axes": [
+  {
+   "tag": "opsz",
+   "name": "Optical size",
+   "min": 9,
+   "default": 9,
+   "max": 40,
+   "registered": true
+  },
+  {
+   "tag": "wght",
+   "name": "Weight",
+   "min": 100,
+   "default": 400,
+   "max": 1000,
+   "registered": true
+  }
+ ],
+ "instances": [
+  {
+   "name": "Thin",
+   "coords": {
+    "opsz": 14,
+    "wght": 100
+   }
+  },
+  {
+   "name": "ExtraLight",
+   "coords": {
+    "opsz": 14,
+    "wght": 200
+   }
+  },
+  {
+   "name": "Light",
+   "coords": {
+    "opsz": 14,
+    "wght": 300
+   }
+  },
+  {
+   "name": "Regular",
+   "coords": {
+    "opsz": 14,
+    "wght": 400
+   }
+  },
+  {
+   "name": "Medium",
+   "coords": {
+    "opsz": 14,
+    "wght": 500
+   }
+  },
+  {
+   "name": "SemiBold",
+   "coords": {
+    "opsz": 14,
+    "wght": 600
+   }
+  },
+  {
+   "name": "Bold",
+   "coords": {
+    "opsz": 14,
+    "wght": 700
+   }
+  },
+  {
+   "name": "ExtraBold",
+   "coords": {
+    "opsz": 14,
+    "wght": 800
+   }
+  },
+  {
+   "name": "Black",
+   "coords": {
+    "opsz": 14,
+    "wght": 900
+   }
+  }
+ ],
+ "features": {
+  "frac": [
+   49,
+   51
+  ],
+  "liga": [
+   102
+  ],
+  "ordn": [],
+  "ss01": [
+   44,
+   59,
+   8216,
+   8217,
+   8218,
+   8220,
+   8221,
+   8222
+  ],
+  "ss02": [
+   97,
+   224,
+   225,
+   226,
+   227,
+   228,
+   229,
+   230,
+   257,
+   259,
+   261
+  ],
+  "ss03": [
+   103,
+   287,
+   289,
+   291
+  ],
+  "ss04": [
+   117,
+   249,
+   250,
+   251,
+   252,
+   361,
+   363,
+   365,
+   367,
+   369,
+   371
+  ],
+  "ss05": [
+   121,
+   253,
+   255,
+   375
+  ],
+  "ss06": [
+   81
+  ],
+  "ss07": [
+   49,
+   51,
+   52,
+   54,
+   57
+  ],
+  "ss08": [
+   8220,
+   8221,
+   8592,
+   8593,
+   8594,
+   8595
+  ],
+  "sups": [
+   49,
+   50,
+   51,
+   52
+  ]
+ },
+ "textGlyphCount": 336
+}

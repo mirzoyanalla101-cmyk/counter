@@ -1,0 +1,296 @@
+{
+ "pages": {
+  "/": {
+   "cls_with_overrides": 0,
+   "font_files": [
+    "v1/tramo/tramo-text.woff2",
+    "v1/ui/counter-ui.woff2"
+   ],
+   "cls_without_overrides": 0,
+   "lcp_ms_throttled": 784,
+   "cls_throttled": 0
+  },
+  "/typefaces": {
+   "cls_with_overrides": 0,
+   "font_files": [
+    "v1/ui/counter-ui.woff2"
+   ],
+   "cls_without_overrides": 0,
+   "lcp_ms_throttled": 784,
+   "cls_throttled": 0
+  },
+  "/typefaces/tramo": {
+   "cls_with_overrides": 0.0005,
+   "font_files": [
+    "v1/pauta/pauta-text.woff2",
+    "v1/tramo/tramo-text.woff2",
+    "v1/ui/counter-ui.woff2"
+   ],
+   "cls_without_overrides": 0,
+   "lcp_ms_throttled": 860,
+   "cls_throttled": 0
+  },
+  "/typefaces/cruce": {
+   "cls_with_overrides": 0.0041,
+   "font_files": [
+    "v1/cruce/cruce-text.woff2",
+    "v1/tramo/tramo-text.woff2",
+    "v1/ui/counter-ui.woff2"
+   ],
+   "cls_without_overrides": 0,
+   "lcp_ms_throttled": 844,
+   "cls_throttled": 0
+  },
+  "/typefaces/pauta": {
+   "cls_with_overrides": 0.0004,
+   "font_files": [
+    "v1/glosa/glosa-text.woff2",
+    "v1/pauta/pauta-text.woff2",
+    "v1/ui/counter-ui.woff2"
+   ],
+   "cls_without_overrides": 0,
+   "lcp_ms_throttled": 944,
+   "cls_throttled": 0
+  },
+  "/typefaces/glosa": {
+   "cls_with_overrides": 0.0006,
+   "font_files": [
+    "v1/cruce/cruce-text.woff2",
+    "v1/glosa/glosa-text.woff2",
+    "v1/ui/counter-ui.woff2"
+   ],
+   "cls_without_overrides": 0,
+   "lcp_ms_throttled": 928,
+   "cls_throttled": 0
+  },
+  "/typefaces/rotulo": {
+   "cls_with_overrides": 0.0003,
+   "font_files": [
+    "v1/rotulo/rotulo-text.woff2",
+    "v1/tramo/tramo-text.woff2",
+    "v1/ui/counter-ui.woff2"
+   ],
+   "cls_without_overrides": 0,
+   "lcp_ms_throttled": 840,
+   "cls_throttled": 0
+  },
+  "/tester": {
+   "cls_with_overrides": 0,
+   "font_files": [
+    "v1/tramo/tramo-text.woff2",
+    "v1/ui/counter-ui.woff2"
+   ],
+   "cls_without_overrides": 0,
+   "lcp_ms_throttled": 828,
+   "cls_throttled": 0
+  },
+  "/journal/why-we-start-at-nine-pixels": {
+   "cls_with_overrides": 0.0048,
+   "font_files": [
+    "v1/tramo/tramo-text.woff2",
+    "v1/ui/counter-ui.woff2"
+   ],
+   "cls_without_overrides": 0,
+   "lcp_ms_throttled": 828,
+   "cls_throttled": 0.0047
+  },
+  "/licensing": {
+   "cls_with_overrides": 0,
+   "font_files": [
+    "v1/ui/counter-ui.woff2"
+   ],
+   "cls_without_overrides": 0,
+   "lcp_ms_throttled": 804,
+   "cls_throttled": 0
+  },
+  "/typefaces/tramo/characters": {
+   "cls_with_overrides": 0.0001,
+   "font_files": [
+    "v1/tramo/tramo-full.woff2",
+    "v1/tramo/tramo-text.woff2",
+    "v1/ui/counter-ui.woff2"
+   ],
+   "cls_without_overrides": 0,
+   "lcp_ms_throttled": 768,
+   "cls_throttled": 0.0174
+  }
+ },
+ "frames": {
+  "tester_size_drag_300px_cpu4x": {
+   "frames": 179,
+   "median_ms": 16.7,
+   "p95_ms": 16.8,
+   "over_20ms_pct": 0.0
+  },
+  "tester_weight_drag_200px_cpu4x": {
+   "frames": 178,
+   "median_ms": 16.7,
+   "p95_ms": 16.7,
+   "over_20ms_pct": 0.0
+  },
+  "tester_lite_mode_engaged_cpu4x": "false",
+  "bigword_sweep_tramo_cpu4x": {
+   "frames": 192,
+   "median_ms": 16.7,
+   "p95_ms": 16.8,
+   "over_20ms_pct": 0.0
+  },
+  "bigword_sweep_cruce_cpu4x": {
+   "frames": 192,
+   "median_ms": 16.7,
+   "p95_ms": 16.7,
+   "over_20ms_pct": 0.0
+  },
+  "bigword_sweep_pauta_cpu4x": {
+   "frames": 192,
+   "median_ms": 16.7,
+   "p95_ms": 16.7,
+   "over_20ms_pct": 0.0
+  },
+  "tester_size_drag_300px_cpu6x": {
+   "frames": 168,
+   "median_ms": 16.7,
+   "p95_ms": 33.3,
+   "over_20ms_pct": 6.0
+  },
+  "tester_weight_drag_200px_cpu6x": {
+   "frames": 178,
+   "median_ms": 16.7,
+   "p95_ms": 16.7,
+   "over_20ms_pct": 0.0
+  },
+  "tester_lite_mode_engaged_cpu6x": "false",
+  "bigword_sweep_tramo_cpu6x": {
+   "frames": 191,
+   "median_ms": 16.7,
+   "p95_ms": 16.7,
+   "over_20ms_pct": 0.0
+  },
+  "bigword_sweep_cruce_cpu6x": {
+   "frames": 191,
+   "median_ms": 16.7,
+   "p95_ms": 16.7,
+   "over_20ms_pct": 0.0
+  },
+  "bigword_sweep_pauta_cpu6x": {
+   "frames": 191,
+   "median_ms": 16.7,
+   "p95_ms": 16.7,
+   "over_20ms_pct": 0.5
+  }
+ },
+ "misc": {
+  "journal_chars_per_line_375px": 40,
+  "journal_chars_per_line_1366px": 69,
+  "characters_rotulo": {
+   "glyphs": 2511,
+   "longtasks_ms": [
+    71
+   ]
+  },
+  "characters_rotulo_search_a": {
+   "ms_to_next_frame": 51,
+   "matches": 3
+  },
+  "nojs_glosa_fonts_loaded": [
+   "Counter UI",
+   "Cruce",
+   "Cruce Fallback",
+   "Glosa",
+   "Glosa Fallback"
+  ],
+  "url_roundtrip": {
+   "len": 189,
+   "face": "Cruce",
+   "size": "33",
+   "tnum": "liga",
+   "inverted": "true",
+   "panes": 2
+  },
+  "tester_heap_mb_before_after_1800_drag_frames": [
+   2.52,
+   2.62
+  ],
+  "search_eng_hits": [
+   "\u014bTramo",
+   "\u014bCruce",
+   "\u014bPauta",
+   "\u014bGlosa",
+   "\u014bR\u00f3tulo"
+  ]
+ },
+ "swap": {
+  "tramo": {
+   "raw_fallback": {
+    "height_before": 100,
+    "height_after": 126,
+    "cls": 0.0024
+   },
+   "metric_matched_fallback": {
+    "height_before": 126,
+    "height_after": 126,
+    "cls": 0
+   }
+  },
+  "cruce": {
+   "raw_fallback": {
+    "height_before": 100,
+    "height_after": 138,
+    "cls": 0.0041
+   },
+   "metric_matched_fallback": {
+    "height_before": 138,
+    "height_after": 138,
+    "cls": 0
+   }
+  },
+  "pauta": {
+   "raw_fallback": {
+    "height_before": 100,
+    "height_after": 132,
+    "cls": 0.0032
+   },
+   "metric_matched_fallback": {
+    "height_before": 132,
+    "height_after": 132,
+    "cls": 0
+   }
+  },
+  "glosa": {
+   "raw_fallback": {
+    "height_before": 100,
+    "height_after": 110,
+    "cls": 0.0007
+   },
+   "metric_matched_fallback": {
+    "height_before": 110,
+    "height_after": 110,
+    "cls": 0
+   }
+  },
+  "rotulo": {
+   "raw_fallback": {
+    "height_before": 100,
+    "height_after": 120,
+    "cls": 0.0017
+   },
+   "metric_matched_fallback": {
+    "height_before": 120,
+    "height_after": 120,
+    "cls": 0
+   }
+  },
+  "ui": {
+   "raw_fallback": {
+    "height_before": 100,
+    "height_after": 100,
+    "cls": 0
+   },
+   "metric_matched_fallback": {
+    "height_before": 100,
+    "height_after": 100,
+    "cls": 0
+   }
+  }
+ }
+}

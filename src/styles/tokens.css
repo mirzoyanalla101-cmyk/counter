@@ -1,0 +1,51 @@
+/* Design tokens. Components use these names only - no hex values outside this
+   file (checked by tests/tokens.test.js). Contrast pairs are tested in
+   tests/contrast.test.js; see DESIGN.md for what each colour is allowed to do. */
+:root {
+  /* Surfaces. The specimen surface is a warm paper, not white: see DESIGN.md 2.5. */
+  --paper: #F3F0E8;
+  --paper-2: #E8E3D7;      /* panels, the licence table, the tester controls */
+  --ink: #16140F;          /* text and specimens; near-black, warm */
+  --ink-2: #5E584D;        /* secondary text: 6.2:1 on paper, 5.5:1 on paper-2 */
+  --rule: #7F7766;         /* boundaries of controls: 3.9:1 on paper, 3.5:1 on paper-2 */
+  --hairline: #D6D0C3;     /* decorative separators only, never a control edge */
+
+  /* The single colour. Interactive things only: links, focus, the active state
+     of a toggle, slider thumbs, the licence result. Never on a specimen. */
+  --accent: #A8321A;
+  --on-accent: #FFFFFF;
+  --select: #EBCFC1;       /* selected specimen text: a pale tint of the accent */
+  --inv-select: #5A2A1C;
+  --scrim: rgb(22 20 15 / 0.55);   /* behind the glyph dialog */
+
+  /* Inverted specimen (a tester tool, not a site theme) */
+  --inv-paper: #15140F;
+  --inv-ink: #ECE8DE;
+  --inv-ink-2: #A8A193;
+  --inv-accent: #F0896B;
+
+  /* Type: interface sizes. Specimen sizes are set by the specimen components. */
+  --t-xs: 0.8125rem;   /* 13px: captions, credits */
+  --t-s: 0.9375rem;    /* 15px: interface default */
+  --t-m: 1.0625rem;    /* 17px: reading text */
+  --t-l: 1.375rem;
+  --t-xl: 2rem;
+  --t-xxl: clamp(2.25rem, 7vw, 3.5rem);
+
+  /* Widths: three, decided before anything else (DESIGN.md 2.7) */
+  --w-read: 35rem;     /* ~66 characters of Tramo at 17px; checked on a phone */
+  --w-wide: 72rem;     /* interface pages, grids */
+  --gutter: clamp(1rem, 4vw, 2.5rem);
+
+  /* Space */
+  --s-1: 0.25rem; --s-2: 0.5rem; --s-3: 0.75rem; --s-4: 1rem;
+  --s-5: 1.5rem; --s-6: 2rem; --s-7: 3rem; --s-8: 5rem;
+
+  /* Motion: feedback 150-250ms; one orchestrated moment (MOTION.md) */
+  --fast: 150ms;
+  --mid: 220ms;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  --tap: 44px;
+  --radius: 3px;
+}
